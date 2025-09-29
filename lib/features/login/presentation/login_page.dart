@@ -66,9 +66,7 @@ class LoginPage extends StatelessWidget {
         ),
         child: BlocConsumer<LoginBloc, LoginState>(
           listener: (context, state) {
-            print(" Current State ---$state");
-
-            if (state is LoginSuccessState) {
+                       if (state is LoginSuccessState) {
               _showSuccessDialog(context);
               Navigator.push(
                 context,

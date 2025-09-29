@@ -1,16 +1,46 @@
-# hipsterinterview
+# 📱 Hipster Interview App
 
-A new Flutter project.
+A Flutter-based mobile application that features:
 
-## Getting Started
+- 🚀 Splash Screen
+- 🔐 Login Screen with mock API call
+- 📞 Video Calling using Agora SDK
+- 👥 Options to Join or Organize a Meeting
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🧰 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Splash Screen**: Beautiful entry screen with branding
+- **Login Page**:
+    - Email & password validation
+    - Uses mock/fake API call to simulate login
+- **Video Call Screen**:
+    - Integrated using [Agora Flutter SDK](https://pub.dev/packages/agora_rtc_engine)
+    - User can:
+        - Start a meeting (host)
+        - Join an existing meeting
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🚀 Getting Started
+
+### 🔧 Prerequisites
+
+- Flutter SDK installed (version >= 3.0.0)
+- A valid Agora App ID ([Create one here](https://console.agora.io/))
+- Android Studio or VS Code
+
+---
+
+### 🛠 Installation
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/SingodiaDivya/hipsterDemo.git
+cd hipsterDemo
+
+2. **Find apk:**
+
+/lib/apkFile/hipster_demo.apk
